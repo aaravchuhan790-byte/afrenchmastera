@@ -1,0 +1,911 @@
+/* ===============================
+   GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:linear-gradient(135deg,#4facfe,#00c6fb,#43e97b);
+
+    min-height:100vh;
+
+    color:#222;
+
+}
+
+/* ===============================
+        MAIN CONTAINER
+==================================*/
+
+.container{
+
+    width:95%;
+
+    max-width:1400px;
+
+    margin:40px auto;
+
+}
+
+/* ===============================
+            HERO
+==================================*/
+
+.hero{
+
+    text-align:center;
+
+    background:white;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    box-shadow:0 15px 45px rgba(0,0,0,.12);
+
+    margin-bottom:40px;
+
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    color:#0f5bd6;
+
+    margin-bottom:15px;
+
+    font-weight:800;
+
+}
+
+.hero p{
+
+    color:#666;
+
+    font-size:20px;
+
+}
+
+/* ===============================
+        WORD LIST GRID
+==================================*/
+
+#wordList{
+
+    list-style:none;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(330px,1fr));
+
+    gap:22px;
+
+}
+/*====================================
+        WORD CARDS
+====================================*/
+
+#wordList li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:#ffffff;
+
+    padding:18px 20px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.10);
+
+    transition:.35s;
+
+    border:2px solid transparent;
+
+}
+
+#wordList li:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#3b82f6;
+
+    box-shadow:
+    0 18px 45px rgba(59,130,246,.25);
+
+}
+
+/*===========================
+      SPEAK BUTTON
+===========================*/
+
+.word-btn{
+
+    min-width:180px;
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    padding:14px 22px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.word-btn:hover{
+
+    transform:scale(1.06);
+
+    box-shadow:
+    0 12px 28px rgba(37,99,235,.35);
+
+}
+
+.word-btn:active{
+
+    transform:scale(.96);
+
+}
+
+/*===========================
+      ENGLISH MEANING
+===========================*/
+
+#wordList li{
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#374151;
+
+}
+
+/*===========================
+      SCROLLBAR
+===========================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e5e7eb;
+
+}
+
+/*===========================
+      HOME BUTTON
+===========================*/
+
+nav{
+
+    margin-top:50px;
+
+    text-align:center;
+
+}
+
+nav a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+
+nav a:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 15px 35px rgba(37,99,235,.35);
+
+}
+/*======================================
+        SEARCH BAR
+======================================*/
+
+.search-box{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:0 auto 40px;
+
+    position:relative;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    padding:18px 60px 18px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ffffff;
+
+    font-size:18px;
+
+    outline:none;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+}
+
+.search-box input:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:0 18px 45px rgba(37,99,235,.25);
+
+}
+
+.search-box i{
+
+    position:absolute;
+
+    right:22px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-size:22px;
+
+    color:#2563eb;
+
+}
+
+/*======================================
+        SPEAKING ANIMATION
+======================================*/
+
+.word-btn.speaking{
+
+    animation:speaking 1s infinite;
+
+}
+
+@keyframes speaking{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px rgba(59,130,246,.6);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/*======================================
+      FLOATING BACKGROUND
+======================================*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:350px;
+
+height:350px;
+
+background:rgba(255,255,255,.15);
+
+border-radius:50%;
+
+top:-120px;
+
+left:-120px;
+
+filter:blur(25px);
+
+animation:floatOne 10s ease-in-out infinite;
+
+z-index:-1;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:280px;
+
+height:280px;
+
+background:rgba(255,255,255,.12);
+
+border-radius:50%;
+
+bottom:-100px;
+
+right:-80px;
+
+filter:blur(20px);
+
+animation:floatTwo 12s ease-in-out infinite;
+
+z-index:-1;
+
+}
+
+@keyframes floatOne{
+
+50%{
+
+transform:translate(40px,40px);
+
+}
+
+}
+
+@keyframes floatTwo{
+
+50%{
+
+transform:translate(-40px,-30px);
+
+}
+
+}
+
+/*======================================
+        HOVER EFFECT
+======================================*/
+
+#wordList li::before{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+top:0;
+
+width:5px;
+
+height:100%;
+
+background:#2563eb;
+
+border-radius:10px;
+
+opacity:0;
+
+transition:.3s;
+
+}
+
+#wordList li{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+#wordList li:hover::before{
+
+opacity:1;
+
+}
+
+/*======================================
+        MOBILE
+======================================*/
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+#wordList{
+
+grid-template-columns:1fr;
+
+}
+
+.word-btn{
+
+width:100%;
+
+}
+
+#wordList li{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+nav a{
+
+width:100%;
+
+text-align:center;
+
+}
+
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(135deg,
+    #f8f9ff,
+    #eef2ff,
+    #ffffff);
+
+    color:#101a66;
+
+}
+
+
+/* MAIN */
+
+.container{
+
+    width:95%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:30px;
+
+}
+
+
+
+/* HOME BUTTON */
+
+nav a{
+
+    position:fixed;
+
+    top:30px;
+
+    left:30px;
+
+    background:white;
+
+    padding:14px 30px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    color:#172554;
+
+    font-weight:700;
+
+    box-shadow:
+    0 10px 30px #c7d2fe;
+
+    transition:.3s;
+
+}
+
+
+nav a:hover{
+
+    transform:translateY(-5px);
+
+    background:#4f46e5;
+
+    color:white;
+
+}
+
+
+
+/* TITLE */
+
+
+.hero{
+
+    text-align:center;
+
+    margin-top:60px;
+
+}
+
+
+.hero h1{
+
+    font-size:70px;
+
+    font-weight:800;
+
+    background:linear-gradient(
+    90deg,
+    #7c3aed,
+    #ec4899,
+    #facc15,
+    #06b6d4
+    );
+
+    
+
+    color:transparent;
+
+}
+
+
+
+.hero p{
+
+    font-size:22px;
+
+    margin-top:15px;
+
+}
+
+
+
+/* SEARCH */
+
+#search{
+
+    width:100%;
+
+    margin:50px auto;
+
+    padding:22px 30px;
+
+    border-radius:50px;
+
+    border:none;
+
+    background:white;
+
+    font-size:20px;
+
+    box-shadow:
+    0 10px 35px #dbeafe;
+
+}
+
+
+
+/* WORD GRID */
+
+
+#wordList{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:25px;
+
+    list-style:none;
+
+}
+
+
+
+/* CARD */
+
+
+#wordList li{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:15px;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+
+#wordList li:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 25px 50px rgba(99,102,241,.25);
+
+}
+
+
+
+/* FRENCH BUTTON */
+
+
+.word-btn{
+
+
+    width:100%;
+
+    padding:22px;
+
+    border:none;
+
+    border-radius:25px;
+
+    color:white;
+
+    font-size:25px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #ff4d9d,
+    #ff8a00,
+    #ffd000
+    );
+
+
+    transition:.4s;
+
+}
+
+
+
+.word-btn:hover{
+
+
+    transform:scale(1.05);
+
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #06b6d4,
+    #8b5cf6,
+    #ec4899
+    );
+
+}
+
+
+
+/* MEANING BOX */
+
+
+.meaning-box{
+
+
+    margin-top:12px;
+
+
+    padding:20px;
+
+
+    border-radius:20px;
+
+
+    background:white;
+
+
+    border:2px solid #eef2ff;
+
+
+    text-align:center;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    color:#172554;
+
+
+
+}
+
+
+
+/* SPEAKER EFFECT */
+
+
+.word-btn:active{
+
+
+    transform:scale(.95);
+
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:900px){
+
+
+#wordList{
+
+
+grid-template-columns:1fr;
+
+
+}
+
+
+
+.hero h1{
+
+
+font-size:42px;
+
+
+}
+
+
+}
+#story-title{
+    font-size:50px;
+    font-weight:800;
+    background:linear-gradient(
+    90deg,
+    BLACK,
+    
+
+    );
+    
+    -webkit-text-fill-color: transparent;
+}.found-word{
+ position:fixed;
+ top:50%;
+ left:50%;
+ transform:translate(-50%,-50%);
+ background:blue;
+ color:white;
+ padding:30px;
+ border-radius:40px;
+ font-size:35px;
+ z-index:9999;
+ animation:go 1s forwards;
+}
+
+
+@keyframes go{
+
+0%{
+opacity:0;
+}
+
+30%{
+opacity:1;
+}
+
+100%{
+left:120%;
+opacity:0;
+}
+
+}

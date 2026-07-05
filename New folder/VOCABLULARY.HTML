@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verbs - French Master</title>
+<link rel="stylesheet" href="VOCABULARY.CSS">
+</head>
+
+<body>
+
+<main class="container">
+
+<header class="hero small">
+<h1>📚 Vocabulary</h1>
+<p>Click any word to hear French pronunciation 🔊</p>
+</header>
+
+<section id="words">
+
+<ul id="wordList">
+
+
+<li><button class="word-btn" data-word="Être">Être  meaning to be 🔊</button> Je suis </li>
+<li><button class="word-btn" data-word="Avoir">Avoir  meaning to have 🔊</button> J’ai </li>
+<li><button class="word-btn" data-word="Aller">Aller  meaning to go 🔊</button> Je vais </li>
+<li><button class="word-btn" data-word="Faire">Faire  meaning to do/make 🔊</button> Je fais </li>
+<li><button class="word-btn" data-word="Dire">Dire  meaning to say 🔊</button> Je dis </li>
+<li><button class="word-btn" data-word="Voir">Voir  meaning to see 🔊</button> Je vois </li>
+<li><button class="word-btn" data-word="Savoir">Savoir  meaning to know 🔊</button> Je sais </li>
+<li><button class="word-btn" data-word="Pouvoir">Pouvoir  meaning to be able to 🔊</button> Je peux </li>
+<li><button class="word-btn" data-word="Vouloir">Vouloir  meaning to want 🔊</button> Je veux </li>
+<li><button class="word-btn" data-word="Venir">Venir  meaning to come 🔊</button> Je viens </li>
+<li><button class="word-btn" data-word="Prendre">Prendre  meaning to take 🔊</button> Je prends </li>
+<li><button class="word-btn" data-word="Mettre">Mettre  meaning to put 🔊</button> Je mets </li>
+<li><button class="word-btn" data-word="Donner">Donner  meaning to give 🔊</button> Je donne </li>
+<li><button class="word-btn" data-word="Parler">Parler  meaning to speak 🔊</button> Je parle </li>
+<li><button class="word-btn" data-word="Écrire">Écrire  meaning to write 🔊</button> J’écris </li>
+<li><button class="word-btn" data-word="Lire">Lire  meaning to read 🔊</button> Je lis </li>
+<li><button class="word-btn" data-word="Manger">Manger  meaning to eat 🔊</button> Je mange </li>
+<li><button class="word-btn" data-word="Boire">Boire  meaning to drink 🔊</button> Je bois </li>
+<li><button class="word-btn" data-word="Dormir">Dormir  meaning to sleep 🔊</button> Je dors </li>
+<li><button class="word-btn" data-word="Travailler">Travailler  meaning to work 🔊</button> Je travaille </li>
+<li><button class="word-btn" data-word="Étudier">Étudier  meaning to study 🔊</button> J’étudie </li>
+<li><button class="word-btn" data-word="Jouer">Jouer  meaning to play 🔊</button> Je joue </li>
+<li><button class="word-btn" data-word="Aimer">Aimer  meaning to like 🔊</button> J’aime </li>
+<li><button class="word-btn" data-word="Détester">Détester  meaning to dislike 🔊</button> Je déteste </li>
+<li><button class="word-btn" data-word="Attendre">Attendre  meaning to wait 🔊</button> J’attends </li>
+<li><button class="word-btn" data-word="Comprendre">Comprendre  meaning to understand 🔊</button> Je comprends </li>
+<li><button class="word-btn" data-word="Entrer">Entrer  meaning to enter 🔊</button> J’entre </li>
+<li><button class="word-btn" data-word="Sortir">Sortir  meaning to exit 🔊</button> Je sors </li>
+<li><button class="word-btn" data-word="Commencer">Commencer  meaning to begin 🔊</button> Je commence </li>
+<li><button class="word-btn" data-word="Finir">Finir  meaning to finish 🔊</button> Je finis </li>
+
+</ul>
+
+</section>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+</nav>
+
+</main>
+
+<script>
+document.querySelectorAll(".word-btn").forEach(button => {
+
+button.addEventListener("click", () => {
+
+const word = button.dataset.word;
+
+speechSynthesis.cancel();
+
+const speech = new SpeechSynthesisUtterance(word);
+
+speech.lang = "fr-FR";
+speech.rate = 0.8;
+speech.pitch = 1;
+speech.volume = 1;
+
+speechSynthesis.speak(speech);
+
+});
+
+});
+</script>
+
+</body>
+</html>

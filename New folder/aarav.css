@@ -1,0 +1,264 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,Arial;
+}
+
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(135deg,#001aff,#fff,#ff003c);
+
+background-size:300% 300%;
+
+animation:bg 8s infinite alternate;
+
+overflow:hidden;
+
+color:white;
+
+}
+
+
+@keyframes bg{
+
+100%{
+
+background-position:right;
+
+}
+
+}
+
+
+
+.auth-buttons{
+
+position:absolute;
+
+top:25px;
+
+right:30px;
+
+}
+
+
+.auth-buttons a{
+
+text-decoration:none;
+
+padding:12px 22px;
+
+border-radius:25px;
+
+margin-left:10px;
+
+font-weight:bold;
+
+color:white;
+
+background:#0008;
+
+transition:.3s;
+
+}
+
+
+
+.auth-buttons a:hover{
+
+transform:scale(1.1);
+
+background:white;
+
+color:#001aff;
+
+}
+
+
+
+
+
+.side-stats{
+
+position:absolute;
+
+top:25px;
+
+left:25px;
+
+}
+
+
+.stat-box{
+
+background:#ffffff35;
+
+backdrop-filter:blur(15px);
+
+padding:12px 20px;
+
+margin:10px;
+
+border-radius:20px;
+
+box-shadow:0 10px 20px #0003;
+
+}
+
+
+
+
+.main{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+
+
+
+.logo{
+
+font-size:70px;
+
+font-weight:900;
+
+text-align:center;
+
+text-shadow:0 10px 20px #0005;
+
+animation:up 2s infinite alternate;
+
+}
+
+
+.logo span{
+
+display:block;
+
+color:#ffe600;
+
+}
+
+
+
+@keyframes up{
+
+to{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+
+
+.tagline{
+
+font-size:25px;
+
+margin:20px;
+
+}
+
+
+
+
+nav ul{
+
+display:flex;
+
+gap:25px;
+
+list-style:none;
+
+}
+
+
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+background:#0007;
+
+padding:18px 30px;
+
+border-radius:30px;
+
+font-size:18px;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+
+
+nav a:hover{
+
+background:white;
+
+color:#ff003c;
+
+transform:translateY(-8px);
+
+}
+
+
+
+
+
+.welcome{
+
+margin-top:40px;
+
+background:#ffffff30;
+
+padding:25px;
+
+border-radius:30px;
+
+backdrop-filter:blur(20px);
+
+text-align:center;
+
+}
+
+
+.welcome h2{
+
+font-size:30px;
+
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}

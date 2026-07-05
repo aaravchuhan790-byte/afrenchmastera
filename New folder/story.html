@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>storys</title>
+    <link rel="stylesheet" href="STORY.CSS" />
+</head>
+<body>
+    <main class="container">
+        <header class="hero small">
+            <h1 id="story-title">STORY</h1>
+            <p>Click a word to hear French pronunciation (uses Web Speech API).</p>
+        </header>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search for a word..." />
+            <i class="fas fa-search"></i>
+        </div>
+        <section id="words">
+            <ul id="wordList">
+                <!-- Example words; replace or load from PDF-derived list -->
+                <li><button class="word-btn" data-word="Laissez-moi vous raconter l’histoire d'un Poulet. Ses amis l’appellent Petit Poulet. Petit Poulet vit dans une petite maison de poulet normale, dans une petite ville normale.">Laissez-moi vous raconter l’histoire d'un Poulet. Ses amis l’appellent Petit Poulet. Petit Poulet vit dans une petite maison de poulet normale, dans une petite ville normale. 🔊</button> Translation: Let me tell you the story of a chicken. His friends call him Chicken Little. Chicken Little lives in a normal little chicken house in a normal little town.</li>
+                <li><button class="word-btn" data-word="Il n’est ni grand, ni petit. Il n’est ni gros, ni maigre. Il n’est ni intelligent ni stupide. Petit Poulet est un poulet tout à fait normal.">Il n’est ni grand, ni petit. Il n’est ni gros, ni maigre. Il n’est ni intelligent ni stupide. Petit Poulet est un poulet tout à fait normal. 🔊</button> Translation: He is neither tall nor short. He is neither fat nor thin. He is neither intelligent nor stupid. Chicken Little is a perfectly normal chicken.</li>
+                <li><button class="word-btn" data-word="Par une matinée tout à fait normale, Petit Poulet mange son petit-déjeuner dans la cuisine. Il aime les toasts avec du beurre et le café à la crème">Par une matinée tout à fait normale, Petit Poulet mange son petit-déjeuner dans la cuisine. Il aime les toasts avec du beurre et le café à la crème 🔊</button> Translation: On a perfectly normal morning, Chicken Little eats his breakfast in the kitchen. He likes toast with butter and cream coffee.</li>
+                <li><button class="word-btn" data-word="Il lit les nouvelles. Il voit une histoire terrifiante avec un titre terrifiant, qui dit : LE CIEL EST EN TRAIN DE TOMBER !">Il lit les nouvelles. Il voit une histoire terrifiante avec un titre terrifiant, qui dit : LE CIEL EST EN TRAIN DE TOMBER ! 🔊</button> Translation: He reads the news. He sees a terrifying story with a frightening headline, which says: THE SKY IS FALLING!</li>
+                <li><button class="word-btn" data-word="Il a si peur qu’il laisse tomber son toast dans son café. Plouf !« Le ciel est en train de tomber ! LE CIEL EST EN TRAIN DE TOMBER ! Je dois prévenir tout le monde ! » crie Petit Poulet.">Il a si peur qu’il laisse tomber son toast dans son café. Plouf !« Le ciel est en train de tomber ! LE CIEL EST EN TRAIN DE TOMBER ! Je dois prévenir tout le monde ! » crie Petit Poulet. 🔊</button> Translation: He is so scared that he drops his toast into his coffee. Plop!
+
+"The sky is falling! THE SKY IS FALLING! I have to warn everyone!" shouts Chicken Little.</li>
+                <li><button class="word-btn" data-word="Chien">Chien 🔊</button> DOG</li>
+                <li><button class="word-btn" data-word="Maison">Maison 🔊</button> HOUSE</li>
+                <li><button class="word-btn" data-word="Fille">Fille 🔊</button> GIRL</li>
+                <li><button class="word-btn" data-word="Garçon">Garçon 🔊</button> BOY</li>
+                <li><button class="word-btn" data-word="L’armoire">L’armoire 🔊</button> WARDROBE</li>
+                <li><button class="word-btn" data-word="La chambre">La chambre 🔊</button> ROOM</li>
+                <li><button class="word-btn" data-word="La commode">La commode 🔊</button> DRESSER</li>
+                <li><button class="word-btn" data-word="La couverture">La couverture 🔊</button> BLANKET</li>
+                <li><button class="word-btn" data-word="La cuisine">La cuisine 🔊</button> KITCHEN</li>
+                <li><button class="word-btn" data-word="Les chaises">Les chaises 🔊</button> CHAIRS</li>
+                <li><button class="word-btn" data-word="Le fauteuil">Le fauteuil 🔊</button> ARMCHAIR</li>
+                <li><button class="word-btn" data-word="La fenêtre">La fenêtre 🔊</button> WINDOW</li>
+                <li><button class="word-btn" data-word="La salle à manger">La salle à manger 🔊</button> DINING ROOM</li>
+                <li><button class="word-btn" data-word="La salle de bain">La salle de bain 🔊</button> BATHROOM</li>
+                <li><button class="word-btn" data-word="Le canapé">Le canapé 🔊</button> SOFA</li>
+                <li><button class="word-btn" data-word="Le garage">Le garage 🔊</button> GARAGE</li>
+                <li><button class="word-btn" data-word="Le jardin">Le jardin 🔊</button> GARDEN</li>
+                <li>  <button class="word-btn" data-word="Le lit">Le lit 🔊</button> BED</li>
+                <li><button class="word-btn" data-word="La maison">La maison 🔊</button> HOUSE</li>
+                <li><button class="word-btn" data-word="Le réfrigérateur">Le réfrigérateur 🔊</button> REFRIGERATOR</li>
+                <li><button class="word-btn" data-word="Le rez-de-chaussée">Le rez-de-chaussée 🔊</button> GROUND FLOOR</li>
+                <li><button class="word-btn" data-word="Le salon">Le salon 🔊</button> LIVING ROOM</li>
+                <li><button class="word-btn" data-word="Les toilettes">Les toilettes 🔊</button> BATHROOM</li>
+                <li><button class="word-btn" data-word="La table">La table 🔊</button> TABLE</li>
+                <li><button class="word-btn" data-word="Le tableau">Le tableau 🔊</button> PAINTING</li>
+                <li><button class="word-btn" data-word="Les rideaux">Les rideaux 🔊</button> CURTAINS</li>
+                <li><button class="word-btn" data-word="L’escalier">L escalier 🔊</button> STAIRS</li>
+                <li> <button class="word-btn" data-word="L’étage">L étage 🔊</button> FLOOR  </li>
+                <li><button class="word-btn" data-word="L’oreiller">L oreiller 🔊</button> PILLOW</li>
+                <li><button class="word-btn" data-word="Les meubles">Les meubles 🔊</button> FURNITURE</li>
+                <li><button class="word-btn" data-word="Le placard">Le placard 🔊</button> CLOSET</li>
+                <li><button class="word-btn" data-word="La poubelle">La poubelle 🔊</button> TRASH CAN</li>
+                <li><button class="word-btn" data-word="Le sous-sol">Le sous-sol 🔊</button> BASEMENT</li>
+                <li><button class="word-btn" data-word="La pièce">La pièce 🔊</button> ROOM</li>
+                <li><button class="word-btn" data-word="Le balcon">Le balcon 🔊</button> BALCONY</li>
+                <li><button class="word-btn" data-word="Le bureau">Le bureau 🔊</button> OFFICE</li>
+                <li><button class="word-btn" data-word="La chaise">La chaise 🔊</button> CHAIR</li>
+                <li><button class="word-btn" data-word="Le couloir">Le couloir 🔊</button> HALLWAY</li>
+                <li><button class="word-btn" data-word="La douche">La douche 🔊</button> SHOWER</li>
+                <li><button class="word-btn" data-word="Le grenier">Le grenier 🔊</button> ATTIC</li>
+                <li><button class="word-btn" data-word="La lampe">La lampe 🔊</button> LAMP </li>
+                <li><button class="word-btn" data-word="Le miroir">Le miroir 🔊</button> MIRROR</li>
+                <li><button class="word-btn" data-word="Le mur">Le mur 🔊</button> WALL</li>
+                <li><button class="word-btn" data-word="Le plafond">Le plafond 🔊</button> CEILING</li>
+                <li><button class="word-btn" data-word="Le plancher">Le plancher 🔊</button> FLOOR</li>
+                <li><button class="word-btn" data-word="La porte d’entrée">La porte d’entrée 🔊</button> FRONT DOOR</li>
+                <li><button class="word-btn" data-word="Le rideau">Le rideau 🔊</button> CURTAIN</li>
+                <li><button class="word-btn" data-word="La salle de séjour">La salle de séjour 🔊</button> LIVING ROOM</li>
+                <li><button class="word-btn" data-word="Le tapis">Le tapis 🔊</button> CARPET</li>
+                <li><button class="word-btn" data-word="La télévision">La télévision 🔊</button> TELEVISION</li>
+                <li><button class="word-btn" data-word="Le toit">Le toit 🔊</button> ROOF</li>
+                <li><button class="word-btn" data-word="Le couvercle">Le couvercle 🔊</button> LID</li>
+                <li><button class="word-btn" data-word="La véranda">La véranda 🔊</button> BALCONY</li>
+                <li><button class="word-btn" data-word="Le vase">Le vase 🔊</button> VASE</li>
+                <li><button class="word-btn" data-word="La baignoire">La baignoire 🔊</button> BATH tub</li>
+                <li><button class="word-btn" data-word="Le congélateur">Le congélateur 🔊</button> FREEZER</li>
+                <li><button class="word-btn" data-word="Le four">Le four 🔊</button> OVEN</li>
+                <li><button class="word-btn" data-word="Le micro-ondes">Le micro-ondes 🔊</button> MICROWAVE</li>
+                <li><button class="word-btn" data-word="Le lave-vaisselle">Le lave-vaisselle 🔊</button> DISH WASHER</li>
+                <li><button class="word-btn" data-word="La machine à laver">La machine à laver 🔊</button> WASHING MACHINE</li>
+                <li><button class="word-btn" data-word="Le sèche-linge">Le sèche-linge 🔊</button> DRYER</li>
+                <li><button class="word-btn" data-word="Le lavabo">Le lavabo 🔊</button> BATH TUB</li>
+                <li><button class="word-btn" data-word="Le robinet">Le robinet 🔊</button> FAUCET</li>
+                <li><button class="word-btn" data-word="L’école">L’école 🔊</button> SCHOOL</li>
+                <li><button class="word-btn" data-word="La classe">La classe 🔊</button> CLASSROOM</li>
+                <li><button class="word-btn" data-word="Le professeur">Le professeur 🔊</button> TEACHER</li>
+                <li><button class="word-btn" data-word="L’élève">L’élève 🔊</button> STUDENT</li>
+                <li><button class="word-btn" data-word="Le tableau">Le tableau 🔊</button> BLACKBOARD</li>
+                <li><button class="word-btn" data-word="La craie">La craie 🔊</button> CHALK</li>
+                <li><button class="word-btn" data-word="Le stylo">Le stylo 🔊</button> PEN</li>
+                <li><button class="word-btn" data-word="Le crayon">Le crayon 🔊</button> PENCIL</li>
+                <li><button class="word-btn" data-word="La gomme">La gomme 🔊</button> ERASER</li>
+                <li><button class="word-btn" data-word="Le cahier">Le cahier 🔊</button> NOTEBOOK</li>
+                <li><button class="word-btn" data-word="Le livre">Le livre 🔊</button> BOOK</li>
+                <li><button class="word-btn" data-word="La bibliothèque">La bibliothèque 🔊</button> LIBRARY</li>
+                <li><button class="word-btn" data-word="La règle">La règle 🔊</button> RULER</li>
+                <li><button class="word-btn" data-word="Le cartable">Le cartable 🔊</button> BACKPACK</li>
+                <li><button class="word-btn" data-word="La trousse">La trousse 🔊</button> PENCIL CASE</li>
+                <li><button class="word-btn" data-word="La feuille">La feuille 🔊</button> PAPER</li>
+                <li><button class="word-btn" data-word="Le bureau">Le bureau 🔊</button> DESK</li>
+                <li><button class="word-btn" data-word="La chaise">La chaise 🔊</button> CHAIR</li>
+                <li><button class="word-btn" data-word="La fenêtre">La fenêtre 🔊</button> WINDOW</li>
+                <li><button class="word-btn" data-word="La porte">La porte 🔊</button> DOOR</li>
+                <li><button class="word-btn" data-word="La cour">La cour 🔊</button> PLAYGROUND</li>
+                <li><button class="word-btn" data-word="La cantine">La cantine 🔊</button> CAFETERIA</li>
+                <li><button class="word-btn" data-word="Le gymnase">Le gymnase 🔊</button> GYMNASIUM</li>
+                <li><button class="word-btn" data-word="Le laboratoire">Le laboratoire 🔊</button> LABORATORY</li>
+                <li><button class="word-btn" data-word="La carte">La carte 🔊</button> MAP</li>
+                <li><button class="word-btn" data-word="Le dictionnaire">Le dictionnaire 🔊</button> DICTIONARY</li>
+                <li><button class="word-btn" data-word="Le sac">Le sac 🔊</button> BAG</li>
+                <li><button class="word-btn" data-word="La peinture">La peinture 🔊</button> PAINTING</li>
+                <li><button class="word-btn" data-word="Le pinceau">Le pinceau 🔊</button> BRUSH</li>
+                <li><button class="word-btn" data-word="Le compas">Le compas 🔊</button> COMPASS</li>
+                <li><button class="word-btn" data-word="Le bureau">Le bureau 🔊</button> DESK</li>
+                <li><button class="word-btn" data-word="La chaise">La chaise 🔊</button> CHAIR</li>
+                <li><button class="word-btn" data-word="L’ordinateur">L’ordinateur 🔊</button> COMPUTER</li>
+                <li><button class="word-btn" data-word="Le clavier">Le clavier 🔊</button> KEYBOARD</li>
+                <li><button class="word-btn" data-word="La souris">La souris 🔊</button> MOUSE</li>
+                <li><button class="word-btn" data-word="L’écran">L’écran 🔊</button> SCREEN</li>
+                <li><button class="word-btn" data-word="Le téléphone">Le téléphone 🔊</button> PHONE</li>
+                <li><button class="word-btn" data-word="La lampe">La lampe 🔊</button> LAMP</li>
+                <li><button class="word-btn" data-word="Le stylo">Le stylo 🔊</button> PEN</li>
+                <li><button class="word-btn" data-word="Le crayon">Le crayon 🔊</button> PENCIL</li>
+                <li><button class="word-btn" data-word="La gomme">La gomme 🔊</button> ERASER</li>
+                <li><button class="word-btn" data-word="Le cahier">Le cahier 🔊</button> NOTEBOOK</li>
+                <li><button class="word-btn" data-word="Le livre">Le livre 🔊</button> BOOK</li>
+                <li><button class="word-btn" data-word="La règle">La règle 🔊</button> RULER</li>
+                <li><button class="word-btn" data-word="Le dictionnaire">Le dictionnaire 🔊</button> DICTIONARY</li>
+                <li><button class="word-btn" data-word="Le réfrigérateur">Le réfrigérateur 🔊</button> REFRIGERATOR</li>
+                <li><button class="word-btn" data-word="Le congélateur">Le congélateur 🔊</button> FREEZER</li>
+                <li><button class="word-btn" data-word="Le four">Le four 🔊</button> OVEN</li>
+                <li><button class="word-btn" data-word="Le micro-ondes">Le micro-ondes 🔊</button> MICROWAVE</li>
+                <li><button class="word-btn" data-word="Le grille-pain">Le grille-pain 🔊</button> TOASTER</li>
+                <li><button class="word-btn" data-word="La cafetière">La cafetière 🔊</button> COFFEE MAKER</li>
+                <li><button class="word-btn" data-word="La bouilloire">La bouilloire 🔊</button> KETTLE</li>
+                <li><button class="word-btn" data-word="Le lave-vaisselle">Le lave-vaisselle 🔊</button> DISH WASHER</li>
+                <li><button class="word-btn" data-word="La machine à laver">La machine à laver 🔊</button> WASHING MACHINE</li>
+                <li><button class="word-btn" data-word="Le sèche-linge">Le sèche-linge 🔊</button> DRYER</li>
+                <li><button class="word-btn" data-word="L’aspirateur">L’aspirateur 🔊</button> VACUUM CLEANER</li>
+                <li><button class="word-btn" data-word="Le ventilateur">Le ventilateur 🔊</button> FAN</li>
+                <li><button class="word-btn" data-word="Le climatiseur">Le climatiseur 🔊</button> AIR CONDITIONER</li>
+                <li><button class="word-btn" data-word="Le chauffage">Le chauffage 🔊</button> HEATING</li>
+                <li><button class="word-btn" data-word="Le fer à repasser">Le fer à repasser 🔊</button> IRON</li>
+                <li><button class="word-btn" data-word="La chemise">La chemise 🔊</button> SHIRT</li>
+                <li><button class="word-btn" data-word="Le pantalon">Le pantalon 🔊</button> PANTS</li>
+                <li><button class="word-btn" data-word="La jupe">La jupe 🔊</button> SKIRT</li>
+                <li><button class="word-btn" data-word="La robe">La robe 🔊</button> DRESS</li>
+                <li><button class="word-btn" data-word="Le manteau">Le manteau 🔊</button> COAT</li>
+                <li><button class="word-btn" data-word="La veste">La veste 🔊</button> JACKET</li>
+                <li><button class="word-btn" data-word="Le pull">Le pull 🔊</button> SWEATER</li>
+                <li><button class="word-btn" data-word="Le tee-shirt">Le tee-shirt 🔊</button> T-SHIRT</li>
+                <li><button class="word-btn" data-word="Le short">Le short 🔊</button> SHORTS</li>
+                <li><button class="word-btn" data-word="Les chaussures">Les chaussures 🔊</button> SHOES</li>
+                <li><button class="word-btn" data-word="Les chaussettes">Les chaussettes 🔊</button> SOCKS</li>
+                <li><button class="word-btn" data-word="Les sandales">Les sandales 🔊</button> SANDALS</li>
+                <li><button class="word-btn" data-word="Les bottes">Les bottes 🔊</button> BOOTS</li>
+                <li><button class="word-btn" data-word="Le chapeau">Le chapeau 🔊</button> HAT</li>
+                <li><button class="word-btn" data-word="La casquette">La casquette 🔊</button> CAP</li>
+                <li><button class="word-btn" data-word="L’écharpe">L’écharpe 🔊</button> SCARF</li>
+                <li><button class="word-btn" data-word="Les gants">Les gants 🔊</button> GLOVES</li>
+                <li><button class="word-btn" data-word="Le pyjama">Le pyjama 🔊</button> PYJAMA</li>
+                <li><button class="word-btn" data-word="Le costume">Le costume 🔊</button> SUIT</li>
+                <li><button class="word-btn" data-word="La cravate">La cravate 🔊</button> TIE</li>
+                <li><button class="word-btn" data-word="La voiture">La voiture 🔊</button> CAR</li>
+                <li><button class="word-btn" data-word="Le bus">Le bus 🔊</button> BUS</li>
+                <li><button class="word-btn" data-word="Le train">Le train 🔊</button> TRAIN</li>
+                <li><button class="word-btn" data-word="Le métro">Le métro 🔊</button> SUBWAY</li>
+                <li><button class="word-btn" data-word="Le tramway">Le tramway 🔊</button> TRAM</li>
+                <li><button class="word-btn" data-word="L’avion">L’avion 🔊</button> AIRPLANE</li>
+                <li><button class="word-btn" data-word="Le bateau">Le bateau 🔊</button> BOAT</li>
+                <li><button class="word-btn" data-word="Le vélo">Le vélo 🔊</button> BICYCLE</li>
+                <li><button class="word-btn" data-word="La moto">La moto 🔊</button> MOTORCYCLE</li>
+                <li><button class="word-btn" data-word="Le camion">Le camion 🔊</button> TRUCK</li>
+                <li><button class="word-btn" data-word="Le taxi">Le taxi 🔊</button> TAXI</li>
+                <li><button class="word-btn" data-word="La navette">La navette 🔊</button> SHUTTLE</li>
+                <li><button class="word-btn" data-word="Le car">Le car 🔊</button> BUS</li>
+                <li><button class="word-btn" data-word="La trottinette">La trottinette 🔊</button> SCOOTER</li>
+                <li><button class="word-btn" data-word="Le scooter">Le scooter 🔊</button> SCOOTER</li>
+                <li><button class="word-btn" data-word="Le médecin">Le médecin 🔊</button> DOCTOR</li>
+                <li><button class="word-btn" data-word="L’infirmier / L’infirmière">L’infirmier / L’infirmière 🔊</button> NURSE</li>
+                <li><button class="word-btn" data-word="Le professeur">Le professeur 🔊</button> TEACHER</li>
+                <li><button class="word-btn" data-word="L’élève">L’élève 🔊</button> STUDENT</li>
+                <li><button class="word-btn" data-word="L’ingénieur">L’ingénieur 🔊</button> ENGINEER</li>
+                <li><button class="word-btn" data-word="Le mécanicien">Le mécanicien 🔊</button> MECHANIC</li>
+                <li><button class="word-btn" data-word="Le chauffeur">Le chauffeur 🔊</button> DRIVER</li>
+                <li><button class="word-btn" data-word="Le pilote">Le pilote 🔊</button> PILOT</li>
+                <li><button class="word-btn" data-word="Le cuisinier">Le cuisinier 🔊</button> CHEF</li>
+                <li><button class="word-btn" data-word="Le serveur">Le serveur 🔊</button> WAITER</li>
+                <li><button class="word-btn" data-word="Le policier">Le policier 🔊</button> POLICE OFFICER</li>
+                <li><button class="word-btn" data-word="Le pompier">Le pompier 🔊</button> FIREFIGHTER</li>
+                <li><button class="word-btn" data-word="Le soldat">Le soldat 🔊</button> SOLDIER</li>
+                <li><button class="word-btn" data-word="Le fermier">Le fermier 🔊</button> FARMER</li>
+                <li><button class="word-btn" data-word="Le boulanger">Le boulanger 🔊</button> BAKERY WORKER</li>
+                <li><button class="word-btn" data-word="Le coiffeur">Le coiffeur 🔊</button> HAIRSTYLIST</li>
+                <li><button class="word-btn" data-word="Le tailleur">Le tailleur 🔊</button> DRESSMAKER</li>
+                <li><button class="word-btn" data-word="Le vendeur">Le vendeur 🔊</button> SALESPERSON</li>
+                <li><button class="word-btn" data-word="Le facteur">Le facteur 🔊</button> MAILMAN</li>
+                <li><button class="word-btn" data-word="Le journaliste">Le journaliste 🔊</button> JOURNALIST</li>
+                <li><button class="word-btn" data-word="Les Alpes">Les Alpes 🔊</button> ALPS</li>
+                <li><button class="word-btn" data-word="Les Pyrénées">Les Pyrénées 🔊</button> PYRENEES</li>
+                <li><button class="word-btn" data-word="Le Massif central">Le Massif central 🔊</button> CENTRAL MASSIF</li>
+                <li><button class="word-btn" data-word="Les Vosges">Les Vosges 🔊</button> VOSGES</li>
+                <li><button class="word-btn" data-word="Le Jura">Le Jura 🔊</button> JURA</li>
+                <li><button class="word-btn" data-word="Les Ardennes ">Les Ardennes 🔊</button> ARDENNES</li>
+                <li><button class="word-btn" data-word="La Corse ">La Corse 🔊</button> CORSICA</li>
+                <li><button class="word-btn" data-word="Le Mont Blanc  ">Le Mont Blanc 🔊</button> MONT BLANC</li>
+                <li><button class="word-btn" data-word="Le Mont Ventoux  ">Le Mont Ventoux 🔊</button> MONT VENTOUX</li>
+                <li><button class="word-btn" data-word="Le Massif de l'Aubrac   ">Le Massif de l'Aubrac  🔊</button> Aubrac Massif</li>
+                <li><button class="word-btn" data-word="La maison individuelle">La maison individuelle 🔊</button> DETACHEH HOUSE</li>
+                <li><button class="word-btn" data-word="L’appartement">L’appartement 🔊</button> APARTMENT</li>
+                <li><button class="word-btn" data-word="La villa">La villa 🔊</button> VILLA</li>
+                <li><button class="word-btn" data-word="Le château">Le château 🔊</button> CASTLE</li>
+                <li><button class="word-btn" data-word="La ferme">La ferme 🔊</button> FARM</li>
+                <li><button class="word-btn" data-word="Le pavillon">Le pavillon 🔊</button> PAVILLION</li>
+                <li><button class="word-btn" data-word="La cabane">La cabane 🔊</button> HUT</li>
+                <li><button class="word-btn" data-word="La maison mitoyenne">La maison mitoyenne 🔊</button> TOWNHOUSE</li>
+                <li><button class="word-btn" data-word="Le duplex">Le duplex 🔊</button> DUPLEX</li>
+                <li><button class="word-btn" data-word="Le bungalow">Le bungalow 🔊</button> BUNGALOW</li>
+  <li><button class="word-btn" data-word="Le Bordeaux">Le Bordeaux 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Bourgogne">Le Bourgogne 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Champagne">Le Champagne 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Beaujolais">Le Beaujolais 🔊</button></li>
+  <li><button class="word-btn" data-word="Les Côtes du Rhône">Les Côtes du Rhône 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Chablis">Le Chablis 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Sancerre">Le Sancerre 🔊</button></li>
+  <li><button class="word-btn" data-word="Les vins d’Alsace">Les vins d’Alsace 🔊</button></li>
+  <li><button class="word-btn" data-word="Les vins de Provence">Les vins de Provence 🔊</button></li>
+  <li><button class="word-btn" data-word="Les vins de la Loire">Les vins de la Loire 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Médoc">Le Médoc 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Saint‑Émilion">Le Saint‑Émilion 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Pomerol">Le Pomerol 🔊</button></li>
+  <li><button class="word-btn" data-word="Le Cahors">Le Cahors 🔊</button></li>
+</ul>
+
+        </section> <nav><a href="index.html">Home</a></nav>
+    </main>
+    <script src="firebase.js"></script>
+    <script src="app.js"></script>
+    <script>
+    document.querySelectorAll(".word-btn").forEach(button => {
+        button.addEventListener("click", () => {
+            const word = button.dataset.word;
+            if (!('speechSynthesis' in window)) {
+                alert('Speech Synthesis not supported in this browser.');
+                return;
+            }
+            const speech = new SpeechSynthesisUtterance(word);
+            speech.lang = 'fr-FR';
+            speech.rate = 1;
+            speech.pitch = 1;
+            speech.volume = 1;
+            // Stop any current utterances and speak the new one
+            speechSynthesis.cancel();
+            speechSynthesis.speak(speech);
+        });
+    });
+
+    </script>
+</body>
+<script>
+
+function searchWord(){
+
+let input = document.getElementById("searchInput")
+.value
+.toLowerCase()
+.trim();
+
+
+let buttons = document.querySelectorAll(".word-btn");
+
+let found = false;
+
+
+buttons.forEach(btn=>{
+
+
+let text = btn.dataset.word.toLowerCase();
+
+
+
+if(text.includes(input) && input !== ""){
+
+
+found = true;
+
+
+// remove old highlight
+document.querySelectorAll(".highlight")
+.forEach(e=>{
+e.classList.remove("highlight");
+});
+
+
+// highlight the word button
+btn.classList.add("highlight");
+
+
+// move visitor to the word
+btn.scrollIntoView({
+behavior:"smooth",
+block:"center"
+});
+
+
+}
+
+
+});
+
+
+
+if(!found){
+
+alert("❌ Word not found");
+
+}
+
+
+}
+
+
+
+document.querySelector(".fa-search")
+.onclick = searchWord;
+
+
+
+document.getElementById("searchInput")
+.addEventListener("keypress",function(e){
+
+if(e.key==="Enter"){
+
+searchWord();
+
+}
+
+});
+
+</script>
+</html>

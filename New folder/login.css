@@ -1,0 +1,404 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(135deg,#001aff,#fff,#ff003c);
+
+    background-size:400% 400%;
+
+    animation:bg 8s infinite alternate;
+
+    overflow:hidden;
+
+}
+
+
+
+@keyframes bg{
+
+    0%{
+        background-position:left;
+    }
+
+    100%{
+        background-position:right;
+    }
+
+}
+
+
+
+body span{
+
+    position:absolute;
+
+    width:80px;
+
+    height:80px;
+
+    background:white;
+
+    opacity:.25;
+
+    border-radius:50%;
+
+    animation:circle 8s infinite;
+
+}
+
+
+
+@keyframes circle{
+
+    0%{
+
+        transform:translateY(100vh);
+
+    }
+
+    100%{
+
+        transform:translateY(-120vh);
+
+    }
+
+}
+
+
+
+
+.container{
+
+
+    width:440px;
+
+
+    padding:50px;
+
+
+    background:
+
+    rgba(255,255,255,.22);
+
+
+    backdrop-filter:blur(25px);
+
+
+    border-radius:50px;
+
+
+    border:2px solid rgba(255,255,255,.7);
+
+
+
+    box-shadow:
+
+
+    0 40px 90px rgba(0,0,0,.35),
+
+
+    inset 0 0 40px rgba(255,255,255,.3);
+
+
+
+    text-align:center;
+
+
+    animation:card 1s;
+
+
+
+}
+
+
+
+@keyframes card{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.5) rotateY(90deg);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1) rotateY(0);
+
+    }
+
+}
+
+
+
+
+.logo{
+
+
+    width:140px;
+
+
+    height:140px;
+
+
+    margin:auto;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+
+    background:white;
+
+
+    border-radius:50%;
+
+
+
+    font-size:85px;
+
+
+
+    box-shadow:
+
+
+    0 20px 40px #0005;
+
+
+
+    animation:up 2s infinite;
+
+
+
+}
+
+
+
+@keyframes up{
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+
+h1{
+
+
+    margin:30px 0;
+
+
+    font-size:42px;
+
+
+    color:white;
+
+
+    font-weight:800;
+
+
+    text-shadow:0 10px 20px #0006;
+
+
+}
+
+
+
+input{
+
+
+    width:100%;
+
+
+    padding:18px;
+
+
+    margin:14px 0;
+
+
+    border:none;
+
+
+    outline:none;
+
+
+
+    border-radius:25px;
+
+
+    font-size:16px;
+
+
+
+    box-shadow:
+
+
+    0 10px 25px #0003;
+
+
+
+}
+
+
+
+input:focus{
+
+
+    transform:scale(1.06);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+button{
+
+
+    width:100%;
+
+
+    padding:18px;
+
+
+    margin-top:25px;
+
+
+
+    border:none;
+
+
+    border-radius:35px;
+
+
+
+    color:white;
+
+
+    font-size:22px;
+
+
+    font-weight:800;
+
+
+
+    cursor:pointer;
+
+
+
+    background:
+
+
+    linear-gradient(90deg,#ff003c,#001aff);
+
+
+
+    box-shadow:
+
+
+    0 20px 35px #0005;
+
+
+
+    transition:.4s;
+
+
+
+}
+
+
+
+button:hover{
+
+
+    transform:translateY(-8px) scale(1.05);
+
+
+    letter-spacing:2px;
+
+
+
+}
+
+
+
+p{
+
+
+    margin-top:28px;
+
+
+    color:white;
+
+
+}
+
+
+
+a{
+
+
+    color:white;
+
+
+    background:#001aff;
+
+
+    padding:8px 18px;
+
+
+    border-radius:25px;
+
+
+    text-decoration:none;
+
+
+    font-weight:800;
+
+
+
+}
+
+
+
+a:hover{
+
+
+    background:#ff003c;
+
+
+}
